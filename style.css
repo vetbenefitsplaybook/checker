@@ -48,3 +48,4 @@ a.pick{color:#e3cf8f;font-weight:600}
 .btn.alt{font-size:1.1rem;min-height:56px}
 .buybox .btn.alt{background:#fff;border-color:#fff;color:var(--navy)}
 .ctas .btn.buy{border-color:var(--navy)}
+.nav{margin:8px 0 12px}.nav a{display:inline-block;color:var(--gold);font-weight:700;text-decoration:none;margin-right:16px;padding:10px 0;min-height:44px}.nav a[aria-current="page"]{text-decoration:underline}.nav a:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
