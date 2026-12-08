@@ -51,22 +51,22 @@
     if (live) {
       h += '<h3>' + esc(name) + '</h3><p class="meta">Last verified ' + esc(live.last_verified) + '</p>' + list(stM);
       if (stO.length) h += '<details><summary>Other ' + esc(name) + ' benefits with different rules (' + stO.length + ')</summary>' + list(stO) + '</details>';
-      h += '<div class="ctas">' + BUY;
+      h += '<div class="ctas">';
     } else {
       var ck = (DATA.checklist_states || []).filter(function (s) { return s.name === name; })[0];
       if (ck && PAGES[name]) {
         h += '<h3>' + esc(name) + '</h3><p>This filter lists federal benefits only. ' + esc(name) + ' state benefits are on the free state page. This checker does not screen them by rating.</p>';
-        h += '<div class="ctas">' + BUY;
+        h += '<div class="ctas">';
         h += '<a class="btn" href="' + esc(PAGES[name]) + '/">Browse ' + esc(name) + ' state benefits</a>';
       } else if (ck) {
         h += '<h3>' + esc(name) + '</h3><p>' + esc(name) + ' benefits aren\'t in this filter. The ' + esc(name) + ' checklist is ready.</p>';
-        h += '<div class="ctas">' + BUY;
+        h += '<div class="ctas">';
       } else if (name === 'District of Columbia') {
         h += '<h3>' + esc(name) + '</h3><p>We don\'t have a DC checklist. The full guide covers every state + DC.</p>';
-        h += '<div class="ctas">' + BUY;
+        h += '<div class="ctas">';
       } else {
         h += '<h3>' + esc(name) + '</h3><p>Our ' + esc(name) + ' checklist isn\'t out yet. The full guide covers every state + DC.</p>';
-        h += '<div class="ctas">' + BUY;
+        h += '<div class="ctas">';
       }
     }
     h += link('', L.free_checklist, 'Free 100% P&amp;T checklist');
