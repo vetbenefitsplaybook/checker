@@ -49,3 +49,4 @@ a.pick{color:#e3cf8f;font-weight:600}
 .buybox .btn.alt{background:#fff;border-color:#fff;color:var(--navy)}
 .ctas .btn.buy{border-color:var(--navy)}
 .nav{margin:8px 0 12px}.nav a{display:inline-block;color:var(--gold);font-weight:700;text-decoration:none;margin-right:16px;padding:10px 0;min-height:44px}.nav a[aria-current="page"]{text-decoration:underline}.nav a:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.topbuy{margin:14px 0 0;padding:8px 12px}.topbuy .btn{margin:6px 0}.topbuy .btn.buy{font-size:1.1rem;min-height:52px;padding:12px 16px}.topbuy .btn.alt{font-size:1rem;min-height:48px}@media (min-width:640px){.topbuy{display:flex;flex-wrap:wrap;gap:10px}.topbuy .btn{flex:1 1 260px;margin:6px 0;width:auto;display:flex;align-items:center;justify-content:center}}
