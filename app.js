@@ -14,7 +14,7 @@
   // Playbook first, then the state checklist add-on, then the bundle (same order as the static state pages).
   function buy(name,url){return link('buy',L_GUIDE,'Get the Playbook ($9.99)')+(url?addOn(name,url):'')+link('alt',BUNDLE,'Playbook + all 50 state checklists ($19.99)');}
   var L_GUIDE = 'https://vetbenefitsplaybook.gumroad.com/l/yvewf';
-  function gum(url){if(!url||(url.indexOf('gumroad.com')<0&&url.indexOf('shop.vetbenefitsplaybook.com')<0))return url;if(url.indexOf('referrer=')>=0)return url;return url+(url.indexOf('?')>=0?'&':'?')+'referrer='+encodeURIComponent('https://vetbenefitsplaybook.com/checker');}
+  function gum(url){if(!url||(url.indexOf('gumroad.com')<0&&url.indexOf('shop.vetbenefitsplaybook.com')<0))return url;if(url.indexOf('referrer=')<0)url=url+(url.indexOf('?')>=0?'&':'?')+'referrer='+encodeURIComponent('https://vetbenefitsplaybook.com/checker');var fm=/\/l\/([^?#\/]+)/.exec(url);if(fm&&(FREE_TEST[fm[1]]||fm[1]==='free-checklist')&&url.indexOf('price=')<0)url+='&wanted=true&price=0';return url;}
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function matches(m, r, pt) {
     if (m.kind === 'all') return true;
