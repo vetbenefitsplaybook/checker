@@ -4,7 +4,7 @@ body{margin:0;font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans
 .wrap{max-width:760px;margin:0 auto;padding:0 16px}
 .skip{position:absolute;left:-999px;top:0;background:#fff;padding:8px;z-index:9}.skip:focus{left:8px}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
-.top{background:var(--navy);color:#fff;padding:20px 0 24px}.top a{color:var(--gold)}
+.top{background:var(--navy);color:#fff;padding:16px 0 8px}.top a{color:var(--gold)}
 .brand{margin:0;color:var(--gold);font-weight:700;letter-spacing:.02em;font-size:.9rem;text-transform:uppercase}
 h1{font-size:1.6rem;line-height:1.2;margin:.3em 0}.lede{margin:0;color:#dfe6f1}
 h2{font-size:1.25rem;margin:.2em 0 .5em}h3{font-size:1.1rem;margin:1.2em 0 .3em;border-bottom:2px solid var(--gold);padding-bottom:2px}
@@ -32,6 +32,23 @@ details{margin-top:12px;border:1px solid var(--line);border-radius:8px;padding:8
 @media (min-width:640px){h1{font-size:2rem}.ctas{display:flex;flex-wrap:wrap;gap:8px}.ctas .btn{width:auto;flex:1 1 200px;margin:0}.states ul{columns:3}}
 @media (prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
 .q{margin:.35em 0;padding-left:20px}.q li{margin:.2em 0}
+html{scroll-padding-bottom:calc(88px + env(safe-area-inset-bottom))}
+body{padding-bottom:calc(80px + env(safe-area-inset-bottom))}
+select,.btn,.item,h2,h3,footer.disc{scroll-margin-bottom:calc(88px + env(safe-area-inset-bottom))}
+.row h4{flex:1 1 auto;min-width:0}
+.tick{flex:0 0 44px;display:flex;align-items:flex-start;justify-content:center;min-height:44px;padding-top:2px}
+.tick input{width:24px;height:24px;margin:0;accent-color:var(--navy)}
+.item.is-saved{background:var(--cream);box-shadow:inset 4px 0 0 var(--gold);border-radius:8px}
+.appbar{position:fixed;left:0;right:0;bottom:0;z-index:20;display:flex;gap:4px;align-items:stretch;background:var(--navy);border-top:3px solid var(--gold);padding:4px 8px calc(4px + env(safe-area-inset-bottom))}
+.appbar a,.appbar button{flex:1 1 0;display:flex;align-items:center;justify-content:center;gap:0;min-height:48px;margin:0;padding:8px 2px;background:transparent;border:0;border-radius:8px;color:var(--gold);font:inherit;font-size:.95rem;font-weight:700;text-align:center;text-decoration:none;white-space:nowrap;cursor:pointer}
+.appbar a[aria-current="page"]{background:#16345f;text-decoration:underline}
+.appbar a:focus-visible,.appbar button:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.installhint{position:fixed;left:0;right:0;bottom:calc(59px + env(safe-area-inset-bottom));z-index:19;margin:0;padding:8px 12px;background:#16345f;color:#fff;border-top:2px solid var(--gold);font-size:.9rem}
+body.has-installhint{padding-bottom:calc(132px + env(safe-area-inset-bottom))}
+.toast{position:fixed;left:16px;right:16px;bottom:calc(80px + env(safe-area-inset-bottom));z-index:30;margin:0;text-align:center;background:var(--navy);color:var(--gold);border:2px solid var(--gold);border-radius:10px;padding:10px 12px;font-weight:700}
+.copyfall{position:fixed;left:8px;right:8px;bottom:calc(80px + env(safe-area-inset-bottom));z-index:30;background:#fff;border:2px solid var(--navy);border-radius:10px;padding:10px}
+.copyfall input{display:block;width:100%;font-size:16px;padding:8px;margin-top:4px;min-height:44px}
+body.view-saved #f,body.view-saved nav.states{display:none}
 
 .stlist{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr;gap:.5rem}
 @media(min-width:640px){.stlist{grid-template-columns:1fr 1fr}}
