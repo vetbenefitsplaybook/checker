@@ -34,20 +34,27 @@ details{margin-top:12px;border:1px solid var(--line);border-radius:8px;padding:8
 .q{margin:.35em 0;padding-left:20px}.q li{margin:.2em 0}
 :root{--browser-toolbar:0px;--safe-bottom:env(safe-area-inset-bottom, 0px);--appbar-h:64px;--below:calc(var(--appbar-h) + var(--browser-toolbar) + var(--safe-bottom))}
 html.ios-browser{--browser-toolbar:88px}
-html{scroll-padding-bottom:var(--below)}
-body{padding-bottom:var(--below)}
-select,.btn,.item,h2,h3,footer.disc,label{scroll-margin-bottom:var(--below)}
+html{height:100%;overflow:hidden}
+body{display:flex;flex-direction:column;height:100%;height:100dvh;max-height:100dvh;overflow:hidden;padding-bottom:0}
+header.top{flex:none}
+main#main{flex:1 1 auto;min-height:0;overflow-y:auto;-webkit-overflow-scrolling:touch;padding-bottom:24px;scroll-padding-bottom:24px}
+#f .hint,#f .btn,#f select,#f label,#f .pt{scroll-margin-bottom:16px}
 @media (display-mode: standalone), (display-mode: fullscreen){
   html.ios-browser{--browser-toolbar:0px}
+}
+@media (max-width:480px){
+  .top{padding:8px 0 0}
+  .nav{margin:4px 0 6px}
+  h1{margin:.15em 0}
+  .lede{line-height:1.35}
+  #f.panel{margin-top:8px;padding-top:10px;padding-bottom:10px}
+  #f label,#f .lbl{margin-top:8px}
 }
 .row h4{flex:1 1 auto;min-width:0}
 .tick{flex:0 0 44px;display:flex;align-items:flex-start;justify-content:center;min-height:44px;padding-top:2px}
 .tick input{width:24px;height:24px;margin:0;accent-color:var(--navy)}
 .item.is-saved{background:var(--cream);box-shadow:inset 4px 0 0 var(--gold);border-radius:8px}
-.appbar{position:fixed;left:0;right:0;bottom:calc(var(--browser-toolbar) + var(--safe-bottom));z-index:20;display:flex;gap:4px;align-items:stretch;background:var(--navy);border-top:3px solid var(--gold);padding:4px 8px}
-@media (display-mode: standalone), (display-mode: fullscreen){
-  .appbar{bottom:0;padding-bottom:calc(4px + var(--safe-bottom))}
-}
+.appbar{position:relative;flex:none;width:100%;z-index:20;display:flex;gap:4px;align-items:stretch;background:var(--navy);border-top:3px solid var(--gold);padding:4px 8px calc(4px + var(--browser-toolbar) + var(--safe-bottom))}
 .appbar a,.appbar button{flex:1 1 0;display:flex;align-items:center;justify-content:center;gap:0;min-height:48px;margin:0;padding:8px 2px;background:transparent;border:0;border-radius:8px;color:var(--gold);font:inherit;font-size:.95rem;font-weight:700;text-align:center;text-decoration:none;white-space:nowrap;cursor:pointer}
 .appbar [hidden]{display:none}
 .appbar a[aria-current="page"]{background:#16345f;text-decoration:underline}
