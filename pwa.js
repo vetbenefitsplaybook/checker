@@ -311,6 +311,9 @@
     });
   }
 
+  var standalone = window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true;
+  if (/iphone|ipad|ipod/i.test(navigator.userAgent || '') && !standalone) document.documentElement.classList.add('ios-browser');
+
   var skip = document.querySelector('a.skip');
   var header = document.querySelector('header');
   if (skip && header && skip.parentNode !== header) header.insertBefore(skip, header.firstChild);
