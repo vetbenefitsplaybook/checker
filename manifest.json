@@ -3,7 +3,7 @@
   "name": "Vet Benefits Playbook",
   "short_name": "VBP",
   "description": "Free checker: pick your state, VA rating and P&T status to see federal and state disabled veteran benefits to look into, each with its official source. General education only.",
-  "start_url": "./",
+  "start_url": "./?source=pwa",
   "scope": "./",
   "display": "standalone",
   "background_color": "#0b1f3a",
@@ -21,6 +21,12 @@
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
+    },
+    {
+      "src": "icon-maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
     },
     {
       "src": "icon-maskable-512.png",

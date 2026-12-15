@@ -4,7 +4,7 @@
    GET requests are network-first: a good response replaces the cache, and
    the cache is used only when the network fails. Data updates show up online,
    and a cached copy is not kept forever across published versions. */
-var CACHE = 'vbp-v3';
+var CACHE = 'vbp-v4';
 var PAGES = [
     'alabama/index.html',
     'alaska/index.html',
@@ -67,7 +67,10 @@ var ASSETS = [
     'manifest.json',
     'icon-192.png',
     'icon-512.png',
+    'icon-maskable-192.png',
     'icon-maskable-512.png',
+    'apple-touch-icon.png',
+    'favicon-32.png',
     'data/benefits.json'
 ];
 
@@ -86,9 +89,15 @@ function putBoth(cache, rel) {
 self.addEventListener('install', function (event) {
   event.waitUntil(
     caches.open(CACHE).then(function (cache) {
-      return Promise.all(PAGES.map(function (rel) { return putBoth(cache, rel); }).concat(
-        ASSETS.map(function (rel) { return cache.add(new URL(rel, self.registration.scope).href); })
-      ));
+      var pages = Promise.allSettled(PAGES.map(function (rel) {
+        return putBoth(cache, rel).catch(function (err) {
+          console.error('precache skipped', rel, err);
+        });
+      }));
+      var assets = Promise.all(ASSETS.map(function (rel) {
+        return cache.add(new URL(rel, self.registration.scope).href);
+      }));
+      return Promise.all([pages, assets]);
     }).then(function () { return self.skipWaiting(); })
   );
 });

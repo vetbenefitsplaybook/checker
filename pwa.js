@@ -258,11 +258,36 @@
     btn.textContent = 'Install';
     btn.setAttribute('aria-label', 'Add to home screen');
     if (nav) nav.appendChild(btn);
-    var hint = document.createElement('p');
+
+    var hint = document.createElement('div');
     hint.id = 'install-msg';
     hint.className = 'installhint';
     hint.hidden = true;
-    document.body.appendChild(hint);
+    var text = document.createElement('p');
+    text.id = 'install-hint-text';
+    text.textContent = 'On iPhone, open the browser Share menu, then tap Add to Home Screen.';
+    var dismiss = document.createElement('button');
+    dismiss.type = 'button';
+    dismiss.className = 'btn';
+    dismiss.textContent = 'Dismiss';
+    dismiss.addEventListener('click', function () {
+      hint.hidden = true;
+      try { localStorage.setItem('vbp-ios-hint', '1'); } catch (e) {}
+    });
+    hint.appendChild(text);
+    hint.appendChild(dismiss);
+    var main = document.getElementById('main');
+    if (main) main.insertBefore(hint, main.firstChild);
+    else document.body.appendChild(hint);
+
+    if (/iphone|ipad|ipod/i.test(navigator.userAgent || '')) {
+      btn.hidden = false;
+      btn.onclick = function () {
+        try { localStorage.removeItem('vbp-ios-hint'); } catch (e) {}
+        hint.hidden = false;
+        try { hint.scrollIntoView({ block: 'nearest' }); } catch (e) {}
+      };
+    }
 
     window.addEventListener('beforeinstallprompt', function (e) {
       e.preventDefault();
@@ -272,13 +297,6 @@
         e.userChoice.then(function () { btn.hidden = true; }).catch(function () {});
       };
     });
-
-    var ua = navigator.userAgent || '';
-    if (/iphone|ipad|ipod/i.test(ua)) {
-      hint.hidden = false;
-      hint.textContent = 'On iPhone, open the browser Share menu, then tap Add to Home Screen.';
-      document.body.classList.add('has-installhint');
-    }
   }
 
   function register() {
@@ -288,8 +306,14 @@
     var base = new URL('./', link.href);
     var opts = { scope: base.pathname };
     try { opts.updateViaCache = 'none'; } catch (e) {}
-    navigator.serviceWorker.register(new URL('sw.js', base).href, opts).catch(function () {});
+    navigator.serviceWorker.register(new URL('sw.js', base).href, opts).catch(function (err) {
+      console.error('Service worker registration failed', err);
+    });
   }
+
+  var skip = document.querySelector('a.skip');
+  var header = document.querySelector('header');
+  if (skip && header && skip.parentNode !== header) header.insertBefore(skip, header.firstChild);
 
   var base = manifestBase();
   appBar(base);

@@ -41,10 +41,15 @@ select,.btn,.item,h2,h3,footer.disc{scroll-margin-bottom:calc(88px + env(safe-ar
 .item.is-saved{background:var(--cream);box-shadow:inset 4px 0 0 var(--gold);border-radius:8px}
 .appbar{position:fixed;left:0;right:0;bottom:0;z-index:20;display:flex;gap:4px;align-items:stretch;background:var(--navy);border-top:3px solid var(--gold);padding:4px 8px calc(4px + env(safe-area-inset-bottom))}
 .appbar a,.appbar button{flex:1 1 0;display:flex;align-items:center;justify-content:center;gap:0;min-height:48px;margin:0;padding:8px 2px;background:transparent;border:0;border-radius:8px;color:var(--gold);font:inherit;font-size:.95rem;font-weight:700;text-align:center;text-decoration:none;white-space:nowrap;cursor:pointer}
+.appbar [hidden]{display:none}
 .appbar a[aria-current="page"]{background:#16345f;text-decoration:underline}
 .appbar a:focus-visible,.appbar button:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
-.installhint{position:fixed;left:0;right:0;bottom:calc(59px + env(safe-area-inset-bottom));z-index:19;margin:0;padding:8px 12px;background:#16345f;color:#fff;border-top:2px solid var(--gold);font-size:.9rem}
-body.has-installhint{padding-bottom:calc(132px + env(safe-area-inset-bottom))}
+.installhint{background:#16345f;color:#fff;border:2px solid var(--gold);border-radius:12px;padding:12px;margin:0 0 12px}
+.installhint p{margin:0 0 8px}
+.installhint .btn{margin:0}
+.installhint[hidden]{display:none}
+h3.itemtitle{font-size:1rem;font-weight:700;margin:0;border:0;padding:0;line-height:1.3}
+.row h3.itemtitle{flex:1 1 auto;min-width:0}
 .toast{position:fixed;left:16px;right:16px;bottom:calc(80px + env(safe-area-inset-bottom));z-index:30;margin:0;text-align:center;background:var(--navy);color:var(--gold);border:2px solid var(--gold);border-radius:10px;padding:10px 12px;font-weight:700}
 .copyfall{position:fixed;left:8px;right:8px;bottom:calc(80px + env(safe-area-inset-bottom));z-index:30;background:#fff;border:2px solid var(--navy);border-radius:10px;padding:10px}
 .copyfall input{display:block;width:100%;font-size:16px;padding:8px;margin-top:4px;min-height:44px}

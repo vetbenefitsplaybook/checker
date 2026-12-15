@@ -63,7 +63,7 @@
           var u = new URL(b.page, location.href);
           if (u.origin === location.origin) pageLink = '<a href="' + esc(u.pathname + u.search) + '">Open this list</a>';
         } catch (e) {}
-        h += '<li class="item is-saved"><div class="row"><label class="tick"><input type="checkbox" checked data-save-id="' + esc(id) + '" data-save-title="' + esc(b.title) + '" data-save-sources="' + sourcesAttr + '" data-save-tag="' + esc(b.tag || '') + '" aria-label="Check off: ' + esc(b.title) + '"></label><h4>' + esc(b.title) + '</h4>' + (b.tag ? '<span class="tag">' + esc(b.tag) + '</span>' : '') + '</div>';
+        h += '<li class="item is-saved"><div class="row"><label class="tick"><input type="checkbox" checked data-save-id="' + esc(id) + '" data-save-title="' + esc(b.title) + '" data-save-sources="' + sourcesAttr + '" data-save-tag="' + esc(b.tag || '') + '" aria-label="Check off: ' + esc(b.title) + '"></label><h3 class="itemtitle">' + esc(b.title) + '</h3>' + (b.tag ? '<span class="tag">' + esc(b.tag) + '</span>' : '') + '</div>';
         h += '<p class="meta">' + links + (links && pageLink ? ' · ' : '') + pageLink + '</p></li>';
       });
       h += '</ul><button type="button" class="btn" id="clear-saved">Clear saved on this device</button>';
@@ -147,7 +147,8 @@
     h += FOOT + '</div>';
     out.innerHTML = h;
     try { if (window.goatcounter && window.goatcounter.bind_events) window.goatcounter.bind_events(); } catch (x) {}
-    var rh = document.getElementById('rh'); if (rh) rh.focus();
+    var rh = document.getElementById('rh');
+    if (rh) { rh.focus(); try { rh.scrollIntoView({ block: 'start' }); } catch (e) {} }
   }
   function current() {
     var pt = form.querySelector('input[name=pt]:checked');
