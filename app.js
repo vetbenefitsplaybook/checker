@@ -10,7 +10,7 @@
   var FREE_TEST = {'california-disabled-veteran-benefits-checklist': 1, 'florida-disabled-veteran-benefits-checklist': 1, 'pa-disabled-veteran-benefits-checklist': 1, 'illinois-disabled-veteran-benefits-checklist': 1, 'connecticut-disabled-veteran-benefits-checklist': 1};
   // Same event names as the static pages: gumroad-<Gumroad permalink>.
   function clk(url){var m=/gumroad\.com\/l\/([^?#\/]+)/.exec(url||'');return m?' data-goatcounter-click="gumroad-'+esc(m[1])+'"':'';}
-  function link(cls,url,text){return '<a class="gumroad-button btn '+cls+'" href="'+esc(gum(url))+'" rel="noopener"'+clk(url)+'>'+text+'</a>';}
+  function link(cls,url,text){var ignore=(url&&String(url).indexOf('/l/disabled-veteran-benefits-by-state')>=0)?' data-gumroad-ignore="true"':'';return '<a class="gumroad-button btn '+cls+'" href="'+esc(gum(url))+'" rel="noopener"'+ignore+clk(url)+'>'+text+'</a>';}
   function addOn(name,url,verb){var m=/\/l\/([^?#\/]+)/.exec(url||''),free=m&&FREE_TEST[m[1]];return link('alt',url,(verb||'Add the full')+' '+esc(name)+' checklist'+(free?': free during a short test (ends Dec 19)':' ($5)'));}
   // Playbook first, then the state checklist add-on, then the bundle (same order as the static state pages).
   function buy(name,url){return link('buy',L_GUIDE,'Get the Playbook ($9.99)')+(url?addOn(name,url):'')+link('alt',BUNDLE,'Playbook + all 50 state checklists ($19.99)');}
