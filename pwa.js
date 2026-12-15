@@ -311,6 +311,61 @@
     });
   }
 
+  function isWantedGumroad(a) {
+    try { return new URL(a.href).searchParams.get('wanted') === 'true'; } catch (e) { return false; }
+  }
+  function markWantedLink(el) {
+    if (!el) return;
+    if (el.nodeType === 1 && el.matches && el.matches('a[href*="gumroad.com/l/"]') && isWantedGumroad(el)) {
+      el.setAttribute('data-gumroad-ignore', 'true');
+    }
+    if (!el.querySelectorAll) return;
+    var links = el.querySelectorAll('a[href*="gumroad.com/l/"]');
+    for (var i = 0; i < links.length; i++) {
+      if (isWantedGumroad(links[i])) links[i].setAttribute('data-gumroad-ignore', 'true');
+    }
+  }
+  function gumroadOverlay() {
+    var nodes = document.body ? document.body.querySelectorAll('*') : [];
+    for (var i = 0; i < nodes.length; i++) {
+      var root = nodes[i].shadowRoot;
+      if (!root) continue;
+      var frame = root.querySelector('iframe');
+      var panel = root.querySelector('.inset-0');
+      if (frame && panel) return { frame: frame, panel: panel };
+    }
+    return null;
+  }
+  document.addEventListener('click', function (e) {
+    var node = e.target;
+    var a = node && node.closest ? node.closest('a[href*="gumroad.com/l/"]') : null;
+    if (!a) return;
+    if (!navigator.onLine) {
+      e.stopImmediatePropagation();
+      return;
+    }
+    if (!isWantedGumroad(a)) return;
+    var overlay = gumroadOverlay();
+    if (!overlay) return;
+    var url;
+    try { url = new URL(a.href); } catch (err) { return; }
+    e.preventDefault();
+    url.searchParams.set('overlay', 'true');
+    overlay.frame.src = url.toString();
+    overlay.frame.style.height = '80vh';
+    overlay.panel.style.display = '';
+    document.body.style.overflow = 'hidden';
+  }, true);
+  markWantedLink(document);
+  if (window.MutationObserver && document.body) {
+    new MutationObserver(function (records) {
+      for (var i = 0; i < records.length; i++) {
+        var added = records[i].addedNodes;
+        for (var j = 0; j < added.length; j++) markWantedLink(added[j]);
+      }
+    }).observe(document.body, { childList: true, subtree: true });
+  }
+
   var standalone = window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true;
   if (/iphone|ipad|ipod/i.test(navigator.userAgent || '') && !standalone) document.documentElement.classList.add('ios-browser');
 
