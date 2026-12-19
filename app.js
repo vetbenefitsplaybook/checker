@@ -5,17 +5,15 @@
   var PAGES={"Alaska": "alaska", "Arkansas": "arkansas", "Connecticut": "connecticut", "Delaware": "delaware", "Hawaii": "hawaii", "Idaho": "idaho", "Iowa": "iowa", "Kansas": "kansas", "Kentucky": "kentucky", "Louisiana": "louisiana", "Maine": "maine", "Massachusetts": "massachusetts", "Minnesota": "minnesota", "Mississippi": "mississippi", "Montana": "montana", "Nebraska": "nebraska", "Nevada": "nevada", "New Hampshire": "new-hampshire", "New Jersey": "new-jersey", "New Mexico": "new-mexico", "North Dakota": "north-dakota", "Oklahoma": "oklahoma", "Oregon": "oregon", "Rhode Island": "rhode-island", "South Dakota": "south-dakota", "Utah": "utah", "Vermont": "vermont", "West Virginia": "west-virginia", "Wyoming": "wyoming"};
   var DATA = null;
   var last = null;
-  var BUNDLE = 'https://vetbenefitsplaybook.gumroad.com/l/disabled-veteran-benefits-by-state';
+  var BUNDLE = '/free/';
   // Free-test checklists (same five as the static state pages). Ends Dec 19, 2026; reverted with the static pages.
-  var FREE_TEST = {'california-disabled-veteran-benefits-checklist': 1, 'florida-disabled-veteran-benefits-checklist': 1, 'pa-disabled-veteran-benefits-checklist': 1, 'illinois-disabled-veteran-benefits-checklist': 1, 'connecticut-disabled-veteran-benefits-checklist': 1};
-  // Same event names as the static pages: gumroad-<Gumroad permalink>.
-  function clk(url){var m=/gumroad\.com\/l\/([^?#\/]+)/.exec(url||'');return m?' data-goatcounter-click="gumroad-'+esc(m[1])+'"':'';}
-  function link(cls,url,text){var ignore=(url&&String(url).indexOf('/l/disabled-veteran-benefits-by-state')>=0)?' data-gumroad-ignore="true"':'';return '<a class="gumroad-button btn '+cls+'" href="'+esc(gum(url))+'" rel="noopener"'+ignore+clk(url)+'>'+text+'</a>';}
-  function addOn(name,url,verb){var m=/\/l\/([^?#\/]+)/.exec(url||''),free=m&&FREE_TEST[m[1]];return link('alt',url,(verb||'Add the full')+' '+esc(name)+' checklist'+(free?': free during a short test (ends Dec 19)':' ($5)'));}
+  // Same event names as the static pages: free-<file name>.
+  function clk(url){var m=/\/free\/(?:states\/)?([^?#\/]+?)(?:\.pdf)?$/.exec(url||'');return m?' data-goatcounter-click="free-'+esc(m[1])+'"':'';}
+  function link(cls,url,text){return '<a class="btn '+cls+'" href="'+esc(url)+'"'+clk(url)+'>'+text+'</a>';}
+  function addOn(name,url,verb){return link('alt',url,'Download the free '+esc(name)+' checklist (PDF)');}
   // Playbook first, then the state checklist add-on, then the bundle (same order as the static state pages).
-  function buy(name,url){return link('buy',L_GUIDE,'Get the Playbook ($9.99)')+(url?addOn(name,url):'')+link('alt',BUNDLE,'Playbook + all 50 state checklists ($19.99)');}
-  var L_GUIDE = 'https://vetbenefitsplaybook.gumroad.com/l/yvewf';
-  function gum(url){if(!url||(url.indexOf('gumroad.com')<0&&url.indexOf('shop.vetbenefitsplaybook.com')<0))return url;if(url.indexOf('referrer=')<0)url=url+(url.indexOf('?')>=0?'&':'?')+'referrer='+encodeURIComponent('https://vetbenefitsplaybook.com/checker');var fm=/\/l\/([^?#\/]+)/.exec(url);if(fm&&(FREE_TEST[fm[1]]||fm[1]==='free-checklist')&&url.indexOf('price=')<0)url+='&wanted=true&price=0';return url;}
+  function buy(name,url){return link('buy',L_GUIDE,'Download the free Playbook (PDF)')+(url?addOn(name,url):'')+link('alt',BUNDLE,'All free downloads');}
+  var L_GUIDE = '/free/100-pt-benefits-playbook-2026.pdf';
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function matches(m, r, pt) {
     if (m.kind === 'all') return true;
@@ -114,7 +112,7 @@
     var ckUrl = live ? live.checklist_url : null;
     if (!live) { var ck0 = (DATA.checklist_states || []).filter(function (s) { return s.name === name; })[0]; ckUrl = ck0 ? ck0.checklist_url : null; }
     var BUY = buy(name, ckUrl);
-    h += '<div class="buybox"><p class="bb-h">Get the Playbook ($9.99)</p>' + BUY + '</div>';
+    h += '<div class="buybox"><p class="bb-h">Free downloads</p>' + BUY + '</div>';
     h += '<p class="meta">These are starting points, not a decision about what you get. Each item has more rules on its official page.</p>';
     h += '<p class="hint">Check an item to save it on this device.</p>';
     var fedO = fed.filter(function (b) { return !matches(b.match, r, pt); });
@@ -141,7 +139,7 @@
         h += '<div class="ctas">';
       }
     }
-    h += link('', L.free_checklist, 'Free 100% P&amp;T checklist');
+    h += link('', L.free_checklist, 'All free downloads');
     h += '<a class="btn" href="states/">Pick your state (A–Z)</a>';
     h += '<a class="btn" href="' + esc(L.subscribe) + '" rel="noopener">Subscribe on YouTube</a></div>';
     h += FOOT + '</div>';

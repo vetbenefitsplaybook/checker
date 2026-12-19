@@ -2,8 +2,8 @@
  "generated": "2026-11-01",
  "note": "General education only. Only items with status \"cleared\" are shown on the site.",
  "links": {
-  "guide": "https://vetbenefitsplaybook.gumroad.com/l/yvewf",
-  "free_checklist": "https://vetbenefitsplaybook.gumroad.com/l/free-checklist",
+  "guide": "/free/100-pt-benefits-playbook-2026.pdf",
+  "free_checklist": "/free/",
   "subscribe": "https://www.youtube.com/@VetBenefitsPlaybook?sub_confirmation=1",
   "vso": "https://www.va.gov/get-help-from-accredited-representative/"
  },
@@ -11,127 +11,127 @@
   {
    "slug": "alabama",
    "name": "Alabama",
-   "checklist_url": "https://vetbenefitsplaybook.gumroad.com/l/alabama-disabled-veteran-benefits-checklist",
+   "checklist_url": "/free/states/alabama-disabled-veteran-benefits-checklist-2026.pdf",
    "last_verified": "2026-10-30"
   },
   {
    "slug": "arizona",
    "name": "Arizona",
-   "checklist_url": "https://vetbenefitsplaybook.gumroad.com/l/arizona-disabled-veteran-benefits-checklist",
+   "checklist_url": "/free/states/arizona-disabled-veteran-benefits-checklist-2026.pdf",
    "last_verified": "2026-10-30"
   },
   {
    "slug": "california",
    "name": "California",
-   "checklist_url": "https://vetbenefitsplaybook.gumroad.com/l/california-disabled-veteran-benefits-checklist",
+   "checklist_url": "/free/states/california-disabled-veteran-benefits-checklist-2026.pdf",
    "last_verified": "2026-10-29"
   },
   {
    "slug": "colorado",
    "name": "Colorado",
-   "checklist_url": "https://vetbenefitsplaybook.gumroad.com/l/colorado-disabled-veteran-benefits-checklist",
+   "checklist_url": "/free/states/colorado-disabled-veteran-benefits-checklist-2026.pdf",
    "last_verified": "2026-10-30"
   },
   {
    "slug": "florida",
    "name": "Florida",
-   "checklist_url": "https://vetbenefitsplaybook.gumroad.com/l/florida-disabled-veteran-benefits-checklist",
+   "checklist_url": "/free/states/florida-disabled-veteran-benefits-checklist-2026.pdf",
    "last_verified": "2026-10-29"
   },
   {
    "slug": "georgia",
    "name": "Georgia",
-   "checklist_url": "https://vetbenefitsplaybook.gumroad.com/l/georgia-disabled-veteran-benefits-checklist",
+   "checklist_url": "/free/states/georgia-disabled-veteran-benefits-checklist-2026.pdf",
    "last_verified": "2026-10-30"
   },
   {
    "slug": "illinois",
    "name": "Illinois",
-   "checklist_url": "https://vetbenefitsplaybook.gumroad.com/l/illinois-disabled-veteran-benefits-checklist",
+   "checklist_url": "/free/states/illinois-disabled-veteran-benefits-checklist-2026.pdf",
    "last_verified": "2026-10-30"
   },
   {
    "slug": "indiana",
    "name": "Indiana",
-   "checklist_url": "https://vetbenefitsplaybook.gumroad.com/l/indiana-disabled-veteran-benefits-checklist",
+   "checklist_url": "/free/states/indiana-disabled-veteran-benefits-checklist-2026.pdf",
    "last_verified": "2026-10-30"
   },
   {
    "slug": "maryland",
    "name": "Maryland",
-   "checklist_url": "https://vetbenefitsplaybook.gumroad.com/l/maryland-disabled-veteran-benefits-checklist",
+   "checklist_url": "/free/states/maryland-disabled-veteran-benefits-checklist-2026.pdf",
    "last_verified": "2026-10-30"
   },
   {
    "slug": "michigan",
    "name": "Michigan",
-   "checklist_url": "https://vetbenefitsplaybook.gumroad.com/l/michigan-disabled-veteran-benefits-checklist",
+   "checklist_url": "/free/states/michigan-disabled-veteran-benefits-checklist-2026.pdf",
    "last_verified": "2026-10-30"
   },
   {
    "slug": "missouri",
    "name": "Missouri",
-   "checklist_url": "https://vetbenefitsplaybook.gumroad.com/l/missouri-disabled-veteran-benefits-checklist",
+   "checklist_url": "/free/states/missouri-disabled-veteran-benefits-checklist-2026.pdf",
    "last_verified": "2026-10-30"
   },
   {
    "slug": "new-york",
    "name": "New York",
-   "checklist_url": "https://vetbenefitsplaybook.gumroad.com/l/new-york-disabled-veteran-benefits-checklist",
+   "checklist_url": "/free/states/new-york-disabled-veteran-benefits-checklist-2026.pdf",
    "last_verified": "2026-10-30"
   },
   {
    "slug": "north-carolina",
    "name": "North Carolina",
-   "checklist_url": "https://vetbenefitsplaybook.gumroad.com/l/north-carolina-disabled-veteran-benefits-checklist",
+   "checklist_url": "/free/states/north-carolina-disabled-veteran-benefits-checklist-2026.pdf",
    "last_verified": "2026-10-29"
   },
   {
    "slug": "ohio",
    "name": "Ohio",
-   "checklist_url": "https://vetbenefitsplaybook.gumroad.com/l/ohio-disabled-veteran-benefits-checklist",
+   "checklist_url": "/free/states/ohio-disabled-veteran-benefits-checklist-2026.pdf",
    "last_verified": "2026-10-29"
   },
   {
    "slug": "pa",
    "name": "Pennsylvania",
-   "checklist_url": "https://vetbenefitsplaybook.gumroad.com/l/pa-disabled-veteran-benefits-checklist",
+   "checklist_url": "/free/states/pa-disabled-veteran-benefits-checklist-2026.pdf",
    "last_verified": "2026-10-27"
   },
   {
    "slug": "south-carolina",
    "name": "South Carolina",
-   "checklist_url": "https://vetbenefitsplaybook.gumroad.com/l/south-carolina-disabled-veteran-benefits-checklist",
+   "checklist_url": "/free/states/south-carolina-disabled-veteran-benefits-checklist-2026.pdf",
    "last_verified": "2026-10-30"
   },
   {
    "slug": "tennessee",
    "name": "Tennessee",
-   "checklist_url": "https://vetbenefitsplaybook.gumroad.com/l/tennessee-disabled-veteran-benefits-checklist",
+   "checklist_url": "/free/states/tennessee-disabled-veteran-benefits-checklist-2026.pdf",
    "last_verified": "2026-10-30"
   },
   {
    "slug": "texas",
    "name": "Texas",
-   "checklist_url": "https://vetbenefitsplaybook.gumroad.com/l/texas-disabled-veteran-benefits-checklist",
+   "checklist_url": "/free/states/texas-disabled-veteran-benefits-checklist-2026.pdf",
    "last_verified": "2026-10-29"
   },
   {
    "slug": "virginia",
    "name": "Virginia",
-   "checklist_url": "https://vetbenefitsplaybook.gumroad.com/l/virginia-disabled-veteran-benefits-checklist",
+   "checklist_url": "/free/states/virginia-disabled-veteran-benefits-checklist-2026.pdf",
    "last_verified": "2026-10-29"
   },
   {
    "slug": "washington",
    "name": "Washington",
-   "checklist_url": "https://vetbenefitsplaybook.gumroad.com/l/washington-disabled-veteran-benefits-checklist",
+   "checklist_url": "/free/states/washington-disabled-veteran-benefits-checklist-2026.pdf",
    "last_verified": "2026-10-30"
   },
   {
    "slug": "wisconsin",
    "name": "Wisconsin",
-   "checklist_url": "https://vetbenefitsplaybook.gumroad.com/l/wisconsin-disabled-veteran-benefits-checklist",
+   "checklist_url": "/free/states/wisconsin-disabled-veteran-benefits-checklist-2026.pdf",
    "last_verified": "2026-10-30"
   }
  ],
@@ -7954,252 +7954,252 @@
   {
    "name": "Alabama",
    "slug": "alabama",
-   "checklist_url": "https://vetbenefitsplaybook.gumroad.com/l/alabama-disabled-veteran-benefits-checklist"
+   "checklist_url": "/free/states/alabama-disabled-veteran-benefits-checklist-2026.pdf"
   },
   {
    "name": "Alaska",
    "slug": "alaska",
-   "checklist_url": "https://vetbenefitsplaybook.gumroad.com/l/alaska-disabled-veteran-benefits-checklist"
+   "checklist_url": "/free/states/alaska-disabled-veteran-benefits-checklist-2026.pdf"
   },
   {
    "name": "Arizona",
    "slug": "arizona",
-   "checklist_url": "https://vetbenefitsplaybook.gumroad.com/l/arizona-disabled-veteran-benefits-checklist"
+   "checklist_url": "/free/states/arizona-disabled-veteran-benefits-checklist-2026.pdf"
   },
   {
    "name": "Arkansas",
    "slug": "arkansas",
-   "checklist_url": "https://vetbenefitsplaybook.gumroad.com/l/arkansas-disabled-veteran-benefits-checklist"
+   "checklist_url": "/free/states/arkansas-disabled-veteran-benefits-checklist-2026.pdf"
   },
   {
    "name": "California",
    "slug": "california",
-   "checklist_url": "https://vetbenefitsplaybook.gumroad.com/l/california-disabled-veteran-benefits-checklist"
+   "checklist_url": "/free/states/california-disabled-veteran-benefits-checklist-2026.pdf"
   },
   {
    "name": "Colorado",
    "slug": "colorado",
-   "checklist_url": "https://vetbenefitsplaybook.gumroad.com/l/colorado-disabled-veteran-benefits-checklist"
+   "checklist_url": "/free/states/colorado-disabled-veteran-benefits-checklist-2026.pdf"
   },
   {
    "name": "Connecticut",
    "slug": "connecticut",
-   "checklist_url": "https://vetbenefitsplaybook.gumroad.com/l/connecticut-disabled-veteran-benefits-checklist"
+   "checklist_url": "/free/states/connecticut-disabled-veteran-benefits-checklist-2026.pdf"
   },
   {
    "name": "Delaware",
    "slug": "delaware",
-   "checklist_url": "https://vetbenefitsplaybook.gumroad.com/l/delaware-disabled-veteran-benefits-checklist"
+   "checklist_url": "/free/states/delaware-disabled-veteran-benefits-checklist-2026.pdf"
   },
   {
    "name": "Florida",
    "slug": "florida",
-   "checklist_url": "https://vetbenefitsplaybook.gumroad.com/l/florida-disabled-veteran-benefits-checklist"
+   "checklist_url": "/free/states/florida-disabled-veteran-benefits-checklist-2026.pdf"
   },
   {
    "name": "Georgia",
    "slug": "georgia",
-   "checklist_url": "https://vetbenefitsplaybook.gumroad.com/l/georgia-disabled-veteran-benefits-checklist"
+   "checklist_url": "/free/states/georgia-disabled-veteran-benefits-checklist-2026.pdf"
   },
   {
    "name": "Hawaii",
    "slug": "hawaii",
-   "checklist_url": "https://vetbenefitsplaybook.gumroad.com/l/hawaii-disabled-veteran-benefits-checklist"
+   "checklist_url": "/free/states/hawaii-disabled-veteran-benefits-checklist-2026.pdf"
   },
   {
    "name": "Idaho",
    "slug": "idaho",
-   "checklist_url": "https://vetbenefitsplaybook.gumroad.com/l/idaho-disabled-veteran-benefits-checklist"
+   "checklist_url": "/free/states/idaho-disabled-veteran-benefits-checklist-2026.pdf"
   },
   {
    "name": "Illinois",
    "slug": "illinois",
-   "checklist_url": "https://vetbenefitsplaybook.gumroad.com/l/illinois-disabled-veteran-benefits-checklist"
+   "checklist_url": "/free/states/illinois-disabled-veteran-benefits-checklist-2026.pdf"
   },
   {
    "name": "Indiana",
    "slug": "indiana",
-   "checklist_url": "https://vetbenefitsplaybook.gumroad.com/l/indiana-disabled-veteran-benefits-checklist"
+   "checklist_url": "/free/states/indiana-disabled-veteran-benefits-checklist-2026.pdf"
   },
   {
    "name": "Iowa",
    "slug": "iowa",
-   "checklist_url": "https://vetbenefitsplaybook.gumroad.com/l/iowa-disabled-veteran-benefits-checklist"
+   "checklist_url": "/free/states/iowa-disabled-veteran-benefits-checklist-2026.pdf"
   },
   {
    "name": "Kansas",
    "slug": "kansas",
-   "checklist_url": "https://vetbenefitsplaybook.gumroad.com/l/kansas-disabled-veteran-benefits-checklist"
+   "checklist_url": "/free/states/kansas-disabled-veteran-benefits-checklist-2026.pdf"
   },
   {
    "name": "Kentucky",
    "slug": "kentucky",
-   "checklist_url": "https://vetbenefitsplaybook.gumroad.com/l/kentucky-disabled-veteran-benefits-checklist"
+   "checklist_url": "/free/states/kentucky-disabled-veteran-benefits-checklist-2026.pdf"
   },
   {
    "name": "Louisiana",
    "slug": "louisiana",
-   "checklist_url": "https://vetbenefitsplaybook.gumroad.com/l/louisiana-disabled-veteran-benefits-checklist"
+   "checklist_url": "/free/states/louisiana-disabled-veteran-benefits-checklist-2026.pdf"
   },
   {
    "name": "Maine",
    "slug": "maine",
-   "checklist_url": "https://vetbenefitsplaybook.gumroad.com/l/maine-disabled-veteran-benefits-checklist"
+   "checklist_url": "/free/states/maine-disabled-veteran-benefits-checklist-2026.pdf"
   },
   {
    "name": "Maryland",
    "slug": "maryland",
-   "checklist_url": "https://vetbenefitsplaybook.gumroad.com/l/maryland-disabled-veteran-benefits-checklist"
+   "checklist_url": "/free/states/maryland-disabled-veteran-benefits-checklist-2026.pdf"
   },
   {
    "name": "Massachusetts",
    "slug": "massachusetts",
-   "checklist_url": "https://vetbenefitsplaybook.gumroad.com/l/massachusetts-disabled-veteran-benefits-checklist"
+   "checklist_url": "/free/states/massachusetts-disabled-veteran-benefits-checklist-2026.pdf"
   },
   {
    "name": "Michigan",
    "slug": "michigan",
-   "checklist_url": "https://vetbenefitsplaybook.gumroad.com/l/michigan-disabled-veteran-benefits-checklist"
+   "checklist_url": "/free/states/michigan-disabled-veteran-benefits-checklist-2026.pdf"
   },
   {
    "name": "Minnesota",
    "slug": "minnesota",
-   "checklist_url": "https://vetbenefitsplaybook.gumroad.com/l/minnesota-disabled-veteran-benefits-checklist"
+   "checklist_url": "/free/states/minnesota-disabled-veteran-benefits-checklist-2026.pdf"
   },
   {
    "name": "Mississippi",
    "slug": "mississippi",
-   "checklist_url": "https://vetbenefitsplaybook.gumroad.com/l/mississippi-disabled-veteran-benefits-checklist"
+   "checklist_url": "/free/states/mississippi-disabled-veteran-benefits-checklist-2026.pdf"
   },
   {
    "name": "Missouri",
    "slug": "missouri",
-   "checklist_url": "https://vetbenefitsplaybook.gumroad.com/l/missouri-disabled-veteran-benefits-checklist"
+   "checklist_url": "/free/states/missouri-disabled-veteran-benefits-checklist-2026.pdf"
   },
   {
    "name": "Montana",
    "slug": "montana",
-   "checklist_url": "https://vetbenefitsplaybook.gumroad.com/l/montana-disabled-veteran-benefits-checklist"
+   "checklist_url": "/free/states/montana-disabled-veteran-benefits-checklist-2026.pdf"
   },
   {
    "name": "Nebraska",
    "slug": "nebraska",
-   "checklist_url": "https://vetbenefitsplaybook.gumroad.com/l/nebraska-disabled-veteran-benefits-checklist"
+   "checklist_url": "/free/states/nebraska-disabled-veteran-benefits-checklist-2026.pdf"
   },
   {
    "name": "Nevada",
    "slug": "nevada",
-   "checklist_url": "https://vetbenefitsplaybook.gumroad.com/l/nevada-disabled-veteran-benefits-checklist"
+   "checklist_url": "/free/states/nevada-disabled-veteran-benefits-checklist-2026.pdf"
   },
   {
    "name": "New Hampshire",
    "slug": "new-hampshire",
-   "checklist_url": "https://vetbenefitsplaybook.gumroad.com/l/new-hampshire-disabled-veteran-benefits-checklist"
+   "checklist_url": "/free/states/new-hampshire-disabled-veteran-benefits-checklist-2026.pdf"
   },
   {
    "name": "New Jersey",
    "slug": "new-jersey",
-   "checklist_url": "https://vetbenefitsplaybook.gumroad.com/l/new-jersey-disabled-veteran-benefits-checklist"
+   "checklist_url": "/free/states/new-jersey-disabled-veteran-benefits-checklist-2026.pdf"
   },
   {
    "name": "New Mexico",
    "slug": "new-mexico",
-   "checklist_url": "https://vetbenefitsplaybook.gumroad.com/l/new-mexico-disabled-veteran-benefits-checklist"
+   "checklist_url": "/free/states/new-mexico-disabled-veteran-benefits-checklist-2026.pdf"
   },
   {
    "name": "New York",
    "slug": "new-york",
-   "checklist_url": "https://vetbenefitsplaybook.gumroad.com/l/new-york-disabled-veteran-benefits-checklist"
+   "checklist_url": "/free/states/new-york-disabled-veteran-benefits-checklist-2026.pdf"
   },
   {
    "name": "North Carolina",
    "slug": "north-carolina",
-   "checklist_url": "https://vetbenefitsplaybook.gumroad.com/l/north-carolina-disabled-veteran-benefits-checklist"
+   "checklist_url": "/free/states/north-carolina-disabled-veteran-benefits-checklist-2026.pdf"
   },
   {
    "name": "North Dakota",
    "slug": "north-dakota",
-   "checklist_url": "https://vetbenefitsplaybook.gumroad.com/l/north-dakota-disabled-veteran-benefits-checklist"
+   "checklist_url": "/free/states/north-dakota-disabled-veteran-benefits-checklist-2026.pdf"
   },
   {
    "name": "Ohio",
    "slug": "ohio",
-   "checklist_url": "https://vetbenefitsplaybook.gumroad.com/l/ohio-disabled-veteran-benefits-checklist"
+   "checklist_url": "/free/states/ohio-disabled-veteran-benefits-checklist-2026.pdf"
   },
   {
    "name": "Oklahoma",
    "slug": "oklahoma",
-   "checklist_url": "https://vetbenefitsplaybook.gumroad.com/l/oklahoma-disabled-veteran-benefits-checklist"
+   "checklist_url": "/free/states/oklahoma-disabled-veteran-benefits-checklist-2026.pdf"
   },
   {
    "name": "Oregon",
    "slug": "oregon",
-   "checklist_url": "https://vetbenefitsplaybook.gumroad.com/l/oregon-disabled-veteran-benefits-checklist"
+   "checklist_url": "/free/states/oregon-disabled-veteran-benefits-checklist-2026.pdf"
   },
   {
    "name": "Pennsylvania",
    "slug": "pa",
-   "checklist_url": "https://vetbenefitsplaybook.gumroad.com/l/pa-disabled-veteran-benefits-checklist"
+   "checklist_url": "/free/states/pa-disabled-veteran-benefits-checklist-2026.pdf"
   },
   {
    "name": "Rhode Island",
    "slug": "rhode-island",
-   "checklist_url": "https://vetbenefitsplaybook.gumroad.com/l/rhode-island-disabled-veteran-benefits-checklist"
+   "checklist_url": "/free/states/rhode-island-disabled-veteran-benefits-checklist-2026.pdf"
   },
   {
    "name": "South Carolina",
    "slug": "south-carolina",
-   "checklist_url": "https://vetbenefitsplaybook.gumroad.com/l/south-carolina-disabled-veteran-benefits-checklist"
+   "checklist_url": "/free/states/south-carolina-disabled-veteran-benefits-checklist-2026.pdf"
   },
   {
    "name": "South Dakota",
    "slug": "south-dakota",
-   "checklist_url": "https://vetbenefitsplaybook.gumroad.com/l/south-dakota-disabled-veteran-benefits-checklist"
+   "checklist_url": "/free/states/south-dakota-disabled-veteran-benefits-checklist-2026.pdf"
   },
   {
    "name": "Tennessee",
    "slug": "tennessee",
-   "checklist_url": "https://vetbenefitsplaybook.gumroad.com/l/tennessee-disabled-veteran-benefits-checklist"
+   "checklist_url": "/free/states/tennessee-disabled-veteran-benefits-checklist-2026.pdf"
   },
   {
    "name": "Texas",
    "slug": "texas",
-   "checklist_url": "https://vetbenefitsplaybook.gumroad.com/l/texas-disabled-veteran-benefits-checklist"
+   "checklist_url": "/free/states/texas-disabled-veteran-benefits-checklist-2026.pdf"
   },
   {
    "name": "Utah",
    "slug": "utah",
-   "checklist_url": "https://vetbenefitsplaybook.gumroad.com/l/utah-disabled-veteran-benefits-checklist"
+   "checklist_url": "/free/states/utah-disabled-veteran-benefits-checklist-2026.pdf"
   },
   {
    "name": "Vermont",
    "slug": "vermont",
-   "checklist_url": "https://vetbenefitsplaybook.gumroad.com/l/vermont-disabled-veteran-benefits-checklist"
+   "checklist_url": "/free/states/vermont-disabled-veteran-benefits-checklist-2026.pdf"
   },
   {
    "name": "Virginia",
    "slug": "virginia",
-   "checklist_url": "https://vetbenefitsplaybook.gumroad.com/l/virginia-disabled-veteran-benefits-checklist"
+   "checklist_url": "/free/states/virginia-disabled-veteran-benefits-checklist-2026.pdf"
   },
   {
    "name": "Washington",
    "slug": "washington",
-   "checklist_url": "https://vetbenefitsplaybook.gumroad.com/l/washington-disabled-veteran-benefits-checklist"
+   "checklist_url": "/free/states/washington-disabled-veteran-benefits-checklist-2026.pdf"
   },
   {
    "name": "West Virginia",
    "slug": "west-virginia",
-   "checklist_url": "https://vetbenefitsplaybook.gumroad.com/l/west-virginia-disabled-veteran-benefits-checklist"
+   "checklist_url": "/free/states/west-virginia-disabled-veteran-benefits-checklist-2026.pdf"
   },
   {
    "name": "Wisconsin",
    "slug": "wisconsin",
-   "checklist_url": "https://vetbenefitsplaybook.gumroad.com/l/wisconsin-disabled-veteran-benefits-checklist"
+   "checklist_url": "/free/states/wisconsin-disabled-veteran-benefits-checklist-2026.pdf"
   },
   {
    "name": "Wyoming",
    "slug": "wyoming",
-   "checklist_url": "https://vetbenefitsplaybook.gumroad.com/l/wyoming-disabled-veteran-benefits-checklist"
+   "checklist_url": "/free/states/wyoming-disabled-veteran-benefits-checklist-2026.pdf"
   }
  ],
  "upcoming_states": [],

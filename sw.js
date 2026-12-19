@@ -4,7 +4,7 @@
    GET requests are network-first: a good response replaces the cache, and
    the cache is used only when the network fails. Data updates show up online,
    and a cached copy is not kept forever across published versions. */
-var CACHE = 'vbp-v8';
+var CACHE = 'vbp-v9';
 var PAGES = [
     'alabama/index.html',
     'alaska/index.html',
@@ -132,7 +132,7 @@ self.addEventListener('fetch', function (event) {
   if (req.method !== 'GET') return;
   var url;
   try { url = new URL(req.url); } catch (e) { return; }
-  // Checkout stays on Gumroad's network. Do not cache or answer those requests.
+  // Checkout hosts are never cached or answered here.
   if (/(^|\.)gumroad\.com$/.test(url.hostname) || /(^|\.)gum\.co$/.test(url.hostname)) return;
   if (url.origin !== self.location.origin) return;
   var scopePath = new URL(self.registration.scope).pathname;
