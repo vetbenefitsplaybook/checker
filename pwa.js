@@ -85,7 +85,7 @@
     for (var i = 0; i < items.length; i++) {
       var li = items[i];
       if (li.querySelector('[data-save-id]')) continue;
-      var h = li.querySelector('h4');
+      var h = li.querySelector('h3, h4');
       if (!h) continue;
       var title = (h.textContent || '').replace(/\s+/g, ' ').trim();
       if (!title) continue;
@@ -312,9 +312,6 @@
   }
 
   // Checkout overlay code removed: every guide and checklist is now a free download.
-
-  var standalone = window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true;
-  if (/iphone|ipad|ipod/i.test(navigator.userAgent || '') && !standalone) document.documentElement.classList.add('ios-browser');
 
   var skip = document.querySelector('a.skip');
   var header = document.querySelector('header');

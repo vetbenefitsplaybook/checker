@@ -6,7 +6,6 @@
   var DATA = null;
   var last = null;
   var BUNDLE = '/free/';
-  // Free-test checklists (same five as the static state pages). Ends Dec 19, 2026; reverted with the static pages.
   // Same event names as the static pages: free-<file name>.
   function clk(url){var m=/\/free\/(?:states\/)?([^?#\/]+?)(?:\.pdf)?$/.exec(url||'');return m?' data-goatcounter-click="free-'+esc(m[1])+'"':'';}
   function link(cls,url,text){return '<a class="btn '+cls+'" href="'+esc(url)+'"'+clk(url)+'>'+text+'</a>';}
@@ -30,7 +29,6 @@
       esc(b.source_label || 'link') + '</a> · Last verified ' + esc(b.last_verified) + '</p></li>';
   }
   function list(arr) { return arr.length ? '<ul class="list">' + arr.map(card).join('') + '</ul>' : '<p class="meta">Nothing in this group for your answers.</p>'; }
-  var FOOT = document.querySelector('footer.disc').outerHTML;
   function safeUrl(url) {
     try {
       var u = new URL(url, location.href);
@@ -142,7 +140,7 @@
     h += link('', L.free_checklist, 'All free downloads');
     h += '<a class="btn" href="states/">Pick your state (A–Z)</a>';
     h += '<a class="btn" href="' + esc(L.subscribe) + '" rel="noopener">Subscribe on YouTube</a></div>';
-    h += FOOT + '</div>';
+    h += '</div>';
     out.innerHTML = h;
     try { if (window.goatcounter && window.goatcounter.bind_events) window.goatcounter.bind_events(); } catch (x) {}
     var rh = document.getElementById('rh');
