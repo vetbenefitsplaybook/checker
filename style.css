@@ -32,29 +32,18 @@ details{margin-top:12px;border:1px solid var(--line);border-radius:8px;padding:8
 @media (min-width:640px){h1{font-size:2rem}.ctas{display:flex;flex-wrap:wrap;gap:8px}.ctas .btn{width:auto;flex:1 1 200px;margin:0}.states ul{columns:3}}
 @media (prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
 .q{margin:.35em 0;padding-left:20px}.q li{margin:.2em 0}
-:root{--browser-toolbar:0px;--safe-bottom:env(safe-area-inset-bottom, 0px);--appbar-h:64px;--below:calc(var(--appbar-h) + var(--browser-toolbar) + var(--safe-bottom))}
-html.ios-browser{--browser-toolbar:88px}
-html{height:100%;overflow:hidden}
-body{display:flex;flex-direction:column;height:100%;height:100dvh;max-height:100dvh;overflow:hidden;padding-bottom:0}
+:root{--safe-bottom:env(safe-area-inset-bottom, 0px);--appbar-h: calc(59px + var(--safe-bottom))}
+html{height:100%}
+body{display:flex;flex-direction:column;height:100%;height:100dvh;max-height:100dvh;overflow:hidden}
 header.top{flex:none}
-main#main{flex:1 1 auto;min-height:0;overflow-y:auto;-webkit-overflow-scrolling:touch;padding-bottom:24px;scroll-padding-bottom:24px}
+main#main{flex:1 1 auto;min-height:0;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;padding-bottom:16px;scroll-padding-bottom:16px}
 #f .hint,#f .btn,#f select,#f label,#f .pt{scroll-margin-bottom:16px}
-@media (display-mode: standalone), (display-mode: fullscreen){
-  html.ios-browser{--browser-toolbar:0px}
-}
-@media (max-width:480px){
-  .top{padding:8px 0 0}
-  .nav{margin:4px 0 6px}
-  h1{margin:.15em 0}
-  .lede{line-height:1.35}
-  #f.panel{margin-top:8px;padding-top:10px;padding-bottom:10px}
-  #f label,#f .lbl{margin-top:8px}
-}
-.row h4{flex:1 1 auto;min-width:0}
+.row h3, .row h4{flex:1 1 auto;min-width:0}
+.row h3{font-size:1rem;font-weight:700;margin:0;border:0;padding:0;line-height:1.3}
 .tick{flex:0 0 44px;display:flex;align-items:flex-start;justify-content:center;min-height:44px;padding-top:2px}
 .tick input{width:24px;height:24px;margin:0;accent-color:var(--navy)}
 .item.is-saved{background:var(--cream);box-shadow:inset 4px 0 0 var(--gold);border-radius:8px}
-.appbar{position:relative;flex:none;width:100%;z-index:20;display:flex;gap:4px;align-items:stretch;background:var(--navy);border-top:3px solid var(--gold);padding:4px 8px calc(4px + var(--browser-toolbar) + var(--safe-bottom))}
+.appbar{position:relative;flex:none;width:100%;z-index:20;display:flex;gap:4px;align-items:stretch;background:var(--navy);border-top:3px solid var(--gold);padding:4px 8px calc(4px + var(--safe-bottom))}
 .appbar a,.appbar button{flex:1 1 0;display:flex;align-items:center;justify-content:center;gap:0;min-height:48px;margin:0;padding:8px 2px;background:transparent;border:0;border-radius:8px;color:var(--gold);font:inherit;font-size:.95rem;font-weight:700;text-align:center;text-decoration:none;white-space:nowrap;cursor:pointer}
 .appbar [hidden]{display:none}
 .appbar a[aria-current="page"]{background:#16345f;text-decoration:underline}
@@ -65,8 +54,8 @@ main#main{flex:1 1 auto;min-height:0;overflow-y:auto;-webkit-overflow-scrolling:
 .installhint[hidden]{display:none}
 h3.itemtitle{font-size:1rem;font-weight:700;margin:0;border:0;padding:0;line-height:1.3}
 .row h3.itemtitle{flex:1 1 auto;min-width:0}
-.toast{position:fixed;left:16px;right:16px;bottom:calc(var(--below) + 8px);z-index:30;margin:0;text-align:center;background:var(--navy);color:var(--gold);border:2px solid var(--gold);border-radius:10px;padding:10px 12px;font-weight:700}
-.copyfall{position:fixed;left:8px;right:8px;bottom:calc(var(--below) + 8px);z-index:30;background:#fff;border:2px solid var(--navy);border-radius:10px;padding:10px}
+.toast{position:fixed;left:16px;right:16px;bottom:calc(var(--appbar-h) + 12px);z-index:30;margin:0;text-align:center;background:var(--navy);color:var(--gold);border:2px solid var(--gold);border-radius:10px;padding:10px 12px;font-weight:700}
+.copyfall{position:fixed;left:8px;right:8px;bottom:calc(var(--appbar-h) + 12px);z-index:30;background:#fff;border:2px solid var(--navy);border-radius:10px;padding:10px}
 .copyfall input{display:block;width:100%;font-size:16px;padding:8px;margin-top:4px;min-height:44px}
 body.view-saved #f,body.view-saved nav.states{display:none}
 
@@ -89,13 +78,22 @@ a.pick{color:#e3cf8f;font-weight:600}
 .nav{margin:8px 0 12px}.nav a{display:inline-block;color:var(--gold);font-weight:700;text-decoration:none;margin-right:16px;padding:10px 0;min-height:44px}.nav a[aria-current="page"]{text-decoration:underline}.nav a:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 .topbuy{margin:14px 0 0;padding:8px 12px}.topbuy .btn{margin:6px 0}.topbuy .btn.buy{font-size:1.1rem;min-height:52px;padding:12px 16px}.topbuy .btn.alt{font-size:1rem;min-height:48px}@media (min-width:640px){.topbuy{display:flex;flex-wrap:wrap;gap:10px}.topbuy .btn{flex:1 1 260px;margin:6px 0;width:auto;display:flex;align-items:center;justify-content:center}}
 
-/* Dec 21, 2026: keep the home form, including "Show benefits", clear of the bottom app bar on phones. */
 @media (max-width:480px){
-  .nav{margin:2px 0 4px}
-  h1{font-size:1.4rem;margin:.1em 0}
-  .top .lede{line-height:1.3}
-  main#main{padding-bottom:40px;scroll-padding-bottom:40px}
-  #f.panel{margin-top:4px;padding-bottom:4px}
-  #f .hint{margin:.25em 0}
-  #f .btn{scroll-margin-bottom:24px}
+  .top{padding:4px 0 0}
+  .nav{margin:0;display:flex;flex-wrap:nowrap;align-items:center;justify-content:space-between;gap:4px}
+  .nav a{margin-right:0;padding:6px 0;font-size:.86rem;white-space:nowrap}
+  h1{margin:.1em 0;font-size:1.45rem;line-height:1.15}
+  .lede{line-height:1.2}
+  #f.panel{margin-top:0;padding-top:4px;padding-bottom:8px}
+  #f label,#f .lbl{margin-top:6px}
+}
+@media (max-width:480px) and (max-height:740px){
+  .brand{font-size:.8rem}
+  h1{margin:0;font-size:1.3rem;line-height:1.1}
+  .lede{font-size:.92rem;line-height:1.15}
+  #f.panel{padding-top:2px;padding-bottom:4px}
+  #f label,#f .lbl{margin-top:4px}
+  #f .hint{margin:.15em 0}
+  #f select{padding:8px 12px;min-height:44px}
+  #f .btn{margin:4px 0;padding:10px 12px;min-height:44px}
 }
