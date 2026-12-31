@@ -4,7 +4,7 @@
    GET requests are network-first: a good response replaces the cache, and
    the cache is used only when the network fails. Data updates show up online,
    and a cached copy is not kept forever across published versions. */
-var CACHE = 'vbp-v14';
+var CACHE = 'vbp-v15';
 var PAGES = [
     'alabama/index.html',
     'alaska/index.html',
@@ -62,6 +62,9 @@ var PAGES = [
 ];
 var ASSETS = [
     'style.css',
+    'email-signup.css',
+    'email-signup.js',
+    'email-signup-service-member.jpg',
     'app.js',
     'pwa.js',
     'manifest.json',
