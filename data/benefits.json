@@ -551,13 +551,13 @@
    "states": [
     "arizona"
    ],
-   "title": "Disabled Veteran Property Tax Exemption (2026)",
-   "summary": "Arizona resident veteran, discharged under honorable conditions, who owns the property VA-rated 100% service-connected: your primary residence is fully exempt. A home you own with your spouse counts as yours alone. An unremarried surviving spouse can keep it while living there (first claimable January 2027, for a veteran who had the full exemption in 2026) Rated under 100% (or any non-service-connected rating): up to $4,873 of assessed value (2026 statewide AZDOR Abstract figure) times your rating % (60% = $2,924) 2026: a household income limit of $39,865 ($47,826 with children) applies to every veteran exemption, including the full one; VA disability pay doesn't count. From tax year 2027 (HB 4168, signed 6/13/26): IU also gets the full exemption and the income limit ends for veterans",
+   "title": "Disabled Veteran Property Tax Exemption (2027)",
+   "summary": "Arizona resident veteran, discharged under honorable conditions, who owns the property VA-rated 100% service-connected or TDIU (starting tax year 2027, HB 4168): your primary residence is fully exempt. A home you own jointly with your spouse is treated as if you owned the entire property. An unremarried surviving spouse can claim the continued exemption prospectively starting tax year 2027 Rated under 100% (or any non-service-connected rating): up to $4,873 of assessed value (2026 statewide AZDOR Abstract figure) times your rating % (60% = $2,924) Starting tax year 2027 (Jan 1, 2027, HB 4168): both the household income limitation and the assessed property value limitation are eliminated for the veteran with a disability exemption, and TDIU gets the full exemption (for 2026, a household income limit of $39,865, or $47,826 with children, applied)",
    "qualifies": [
     "Arizona resident veteran, discharged under honorable conditions, who owns the property",
-    "VA-rated 100% service-connected: your primary residence is fully exempt. A home you own with your spouse counts as yours alone. An unremarried surviving spouse can keep it while living there (first claimable January 2027, for a veteran who had the full exemption in 2026)",
+    "VA-rated 100% service-connected or TDIU (starting tax year 2027, HB 4168): your primary residence is fully exempt. A home you own jointly with your spouse is treated as if you owned the entire property. An unremarried surviving spouse can claim the continued exemption prospectively starting tax year 2027",
     "Rated under 100% (or any non-service-connected rating): up to $4,873 of assessed value (2026 statewide AZDOR Abstract figure) times your rating % (60% = $2,924)",
-    "2026: a household income limit of $39,865 ($47,826 with children) applies to every veteran exemption, including the full one; VA disability pay doesn't count. From tax year 2027 (HB 4168, signed 6/13/26): IU also gets the full exemption and the income limit ends for veterans"
+    "Starting tax year 2027 (Jan 1, 2027, HB 4168): both the household income limitation and the assessed property value limitation are eliminated for the veteran with a disability exemption, and TDIU gets the full exemption (for 2026, a household income limit of $39,865, or $47,826 with children, applied)"
    ],
    "source_url": "https://azdor.gov/business/property-tax/property-tax-faqs",
    "source_label": "AZ DOR exemption FAQ",
@@ -909,14 +909,14 @@
    "states": [
     "california"
    ],
-   "title": "Disabled Veterans' Property Tax Exemption (Basic): $180,671 for 2026",
-   "summary": "Rated 100% service-connected, or paid at the 100% rate for unemployability, or blind in both eyes (visual acuity 5/200 or less, or a 5° field or less), or lost use of 2 or more limbs The home is your principal place of residence in California Discharge other than dishonorable, and service during a period listed in Rev. & Tax. Code § 205.5 Unmarried surviving spouses can qualify (e.g., the veteran died of a service-connected cause) 2026 amount: $180,671 off the home's full value",
+   "title": "Disabled Veterans' Property Tax Exemption (Basic): $185,889 for 2027",
+   "summary": "Rated 100% service-connected, or paid at the 100% rate for unemployability, or blind in both eyes (visual acuity 5/200 or less, or a 5° field or less), or lost use of 2 or more limbs The home is your principal place of residence in California Discharge other than dishonorable, and service during a period listed in Rev. & Tax. Code § 205.5 Unmarried surviving spouses can qualify (e.g., the veteran died of a service-connected cause) 2027 BOE LTA 2026/019 amount: $185,889 off the home's full value (for lien dates on or after Jan 1, 2027 and before Jan 1, 2032, SB 296 / Rev. & Tax. Code § 205.5.1 generally replaces this amount with 50% of the first $1,000,000 of full value, except that a home worth $371,778 or less whose household income is over $83,474 stays on this exemption (dollar amounts adjust annually); confirm with your county assessor)",
    "qualifies": [
     "Rated 100% service-connected, or paid at the 100% rate for unemployability, or blind in both eyes (visual acuity 5/200 or less, or a 5° field or less), or lost use of 2 or more limbs",
     "The home is your principal place of residence in California",
     "Discharge other than dishonorable, and service during a period listed in Rev. & Tax. Code § 205.5",
     "Unmarried surviving spouses can qualify (e.g., the veteran died of a service-connected cause)",
-    "2026 amount: $180,671 off the home's full value"
+    "2027 BOE LTA 2026/019 amount: $185,889 off the home's full value (for lien dates on or after Jan 1, 2027 and before Jan 1, 2032, SB 296 / Rev. & Tax. Code § 205.5.1 generally replaces this amount with 50% of the first $1,000,000 of full value, except that a home worth $371,778 or less whose household income is over $83,474 stays on this exemption (dollar amounts adjust annually); confirm with your county assessor)"
    ],
    "source_url": "https://www.boe.ca.gov/proptaxes/dv_exemption.htm",
    "source_label": "BOE DV Exemption page",
@@ -955,12 +955,12 @@
    "states": [
     "california"
    ],
-   "title": "Low-Income Level of the Same Exemption: $271,009 for 2026",
-   "summary": "Meet the basic exemption rules (item 1) Household income at or under $81,131 (2026 limit). The BOE counts all VA and Social Security benefits as household income 2026 amount: $271,009 instead of $180,671",
+   "title": "Low-Income Level of the Same Exemption: $278,836 for 2027",
+   "summary": "Meet the basic exemption rules (item 1) Household income at or under $83,474 (2027 limit). The BOE counts all VA and Social Security benefits as household income 2027 BOE LTA 2026/019 amount: $278,836 instead of $185,889 (for lien dates on or after Jan 1, 2027 and before Jan 1, 2032, SB 296 / Rev. & Tax. Code § 205.5.1 instead gives 100% of the first $1,000,000 of full value to households at or under the $83,474 income limit (dollar amounts adjust annually); confirm with your county assessor)",
    "qualifies": [
     "Meet the basic exemption rules (item 1)",
-    "Household income at or under $81,131 (2026 limit). The BOE counts all VA and Social Security benefits as household income",
-    "2026 amount: $271,009 instead of $180,671"
+    "Household income at or under $83,474 (2027 limit). The BOE counts all VA and Social Security benefits as household income",
+    "2027 BOE LTA 2026/019 amount: $278,836 instead of $185,889 (for lien dates on or after Jan 1, 2027 and before Jan 1, 2032, SB 296 / Rev. & Tax. Code § 205.5.1 instead gives 100% of the first $1,000,000 of full value to households at or under the $83,474 income limit (dollar amounts adjust annually); confirm with your county assessor)"
    ],
    "source_url": "https://www.boe.ca.gov/proptaxes/dv_exemption.htm",
    "source_label": "BOE DV Exemption page",
@@ -1091,10 +1091,10 @@
     "california"
    ],
    "title": "Reduced-Fee Fishing and Hunting Licenses",
-   "summary": "Honorably discharged veteran with a 50%+ service-connected disability rating Fishing: resident or nonresident. Fee $10.04 at CDFW offices, $10.54 from license agents; valid 365 days from purchase Hunting: resident or nonresident. You also need to meet California hunter education rules",
+   "summary": "Honorably discharged veteran with a 50%+ service-connected disability rating Fishing: resident or nonresident. 2027 fee $10.30 at CDFW offices, $10.80 from license agents; valid 365 days from purchase Hunting: resident or nonresident. You also need to meet California hunter education rules",
    "qualifies": [
     "Honorably discharged veteran with a 50%+ service-connected disability rating",
-    "Fishing: resident or nonresident. Fee $10.04 at CDFW offices, $10.54 from license agents; valid 365 days from purchase",
+    "Fishing: resident or nonresident. 2027 fee $10.30 at CDFW offices, $10.80 from license agents; valid 365 days from purchase",
     "Hunting: resident or nonresident. You also need to meet California hunter education rules"
    ],
    "source_url": "https://wildlife.ca.gov/Licensing/Fishing",
